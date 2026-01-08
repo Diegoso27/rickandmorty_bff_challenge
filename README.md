@@ -1,6 +1,6 @@
 # Rick & Morty API con NestJs
 
-Backend desarrollado con NestJs:
+## Backend desarrollado con NestJs:
   - Consume la API publica de Rick & Morty
   - Filtra y limpia los datos no deseados
   - Expone endpoint para obtener personajes de especie humana
