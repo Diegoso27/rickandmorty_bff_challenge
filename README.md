@@ -1,4 +1,4 @@
-## Rick & Morty API con NestJs
+# Rick & Morty API con NestJs
 
 Backend desarrollado con NestJs:
   - Consume la API publica de Rick & Morty
@@ -8,32 +8,35 @@ Backend desarrollado con NestJs:
 
 ## Pasos para levantar el servidor: 
 
-Abrir terminal en la raiz del proyecto "cd Backend/nest-rym" 
-
-## Instalar Dependecias
+1. Abrir terminal en la raiz del proyecto "cd Backend/nest-rym" 
+2. Instalar dependecias
+```
 npm install
-
-## Levantar servidor en modo desarrollador
+```
+3. Levantar servidor en modo desarrollador
+```
 npm run start:dev
-
-###############################################################################
+```
 
 ## Frontend con ReactJs y NextJs
 
 Aplicación web para visualizar y buscar personajes humanos de Rick & Morty:
 
-Consume los datos del backend
-Muestra los personajes en Cards personalizadas
-Se pueden buscar personajes por nombre
+- Consume los datos del backend
+- Muestra los personajes en Cards personalizadas
+- Se pueden buscar personajes por nombre
 
 
 ## Pasos para levantar el servidor: 
 
-Abrir terminal en la raiz del proyecto "cd Backend/next-rym" 
-
-## Instalar dependencias 
+1. Abrir terminal en la raiz del proyecto "cd Backend/next-rym" 
+2. Instalar dependencias 
+```
 npm install
-
-## Levantar aplicación en modo desarrollo
+```
+3. Levantar aplicación en modo desarrollo
+```
 npm run dev
+```
+
 
